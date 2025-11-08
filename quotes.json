@@ -1,0 +1,32 @@
+{
+    "joy": [
+        "Keep spreading your positivity!",
+        "Happiness looks good on you.",
+        "Enjoy the little moments, they make life big."
+    ],
+    "sadness": [
+        "It’s okay to feel sad. Better days are coming.",
+        "You’ve handled so much already, you can handle this too.",
+        "Every storm runs out of rain. Keep going!"
+    ],
+    "anger": [
+        "Take a deep breath. You deserve peace.",
+        "Try to let go, not for them but for yourself.",
+        "Don’t let anger control you — you are stronger than that."
+    ],
+    "fear": [
+        "Courage isn’t the absence of fear, but action in spite of it.",
+        "You are safe. You are strong.",
+        "Don’t let fear decide your future."
+    ],
+    "love": [
+        "Love yourself first, and everything else falls into place.",
+        "Spread love wherever you go.",
+        "Your heart knows the way — follow it."
+    ],
+    "neutral": [
+        "Every day is a new opportunity to shine.",
+        "Stay calm, stay focused.",
+        "You’re doing great — keep it up!"
+    ]
+}
